@@ -9,27 +9,34 @@ $this->layout(
 );
 ?>
 
-<div class="public-page">
-    <div class="card">
-        <div class="card-body">
-            <div class="row mb-4">
-                <div class="col-sm">
-                    <h2 class="card-title mb-0 text-center"><?=__('Forgot Password')?></h2>
+<div class="public-page tw:px-4 tw:py-10">
+    <div class="tw:w-full tw:max-w-md">
+        <div class="tw:overflow-hidden tw:rounded-2xl tw:bg-white tw:shadow-xl tw:shadow-black/10 tw:ring-1 tw:ring-black/5 tw:dark:bg-gray-900 tw:dark:shadow-black/40 tw:dark:ring-white/10">
+            <div class="tw:bg-gradient-to-br tw:from-brand-500 tw:to-brand-800 tw:px-8 tw:py-10 tw:text-center">
+                <div class="tw:mx-auto tw:mb-4 tw:flex tw:h-14 tw:w-14 tw:items-center tw:justify-center tw:rounded-full tw:bg-white/15 tw:ring-1 tw:ring-white/30">
+                    <?= $this->fetch('icons/password', ['class' => 'tw:h-7 tw:w-7 tw:text-white']) ?>
                 </div>
+                <h2 class="tw:text-2xl tw:font-semibold tw:tracking-tight tw:text-white"><?= __('Forgot Password') ?></h2>
             </div>
 
-            <p class="card-text">
-                <?=__('This installation\'s administrator has not configured this functionality.')?>
-            </p>
-            <p class="card-text">
-                <?=__(
-                    'Contact an administrator to reset your password following the instructions in our documentation:'
-                )?>
-            </p>
+            <div class="tw:px-8 tw:py-8">
+                <p class="tw:text-sm tw:text-gray-600 tw:dark:text-gray-300">
+                    <?= __('This installation\'s administrator has not configured this functionality.') ?>
+                </p>
+                <p class="tw:mt-3 tw:text-sm tw:text-gray-600 tw:dark:text-gray-300">
+                    <?= __(
+                        'Contact an administrator to reset your password following the instructions in our documentation:'
+                    ) ?>
+                </p>
 
-            <a class="btn btn-primary btn-block mt-2 mb-3" href="/docs/administration/users/#resetting-an-account-password" target="_blank">
-                <?=__('Password Reset Instructions')?>
-            </a>
+                <a
+                    class="tw:mt-6 tw:flex tw:w-full tw:items-center tw:justify-center tw:rounded-lg tw:bg-brand-600 tw:px-4 tw:py-2.5 tw:text-sm tw:font-semibold tw:text-white tw:shadow-sm tw:transition tw:hover:bg-brand-700 tw:focus:outline-none tw:focus:ring-2 tw:focus:ring-brand-500 tw:focus:ring-offset-2 tw:dark:focus:ring-offset-gray-900"
+                    href="/docs/administration/users/#resetting-an-account-password"
+                    target="_blank"
+                >
+                    <?= __('Password Reset Instructions') ?>
+                </a>
+            </div>
         </div>
     </div>
 </div>

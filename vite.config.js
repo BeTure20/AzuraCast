@@ -4,6 +4,7 @@ import {glob} from "glob";
 import {resolve} from "path";
 import biomePlugin from 'vite-plugin-biome';
 import Icons from 'unplugin-icons/vite';
+import tailwindcss from '@tailwindcss/vite';
 
 const inputs = {};
 
@@ -128,6 +129,7 @@ export default defineConfig({
     },
     plugins: [
         vue(),
+        tailwindcss(),
         Icons({
             compiler: 'vue3',
             iconCustomizer(collection, icon, props) {
