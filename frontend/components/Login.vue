@@ -99,7 +99,7 @@
                             type="submit"
                             role="button"
                             :title="$gettext('Sign In')"
-                            class="tw:flex tw:w-full tw:items-center tw:justify-center tw:rounded-lg tw:bg-brand-600 tw:px-4 tw:py-2.5 tw:text-sm tw:font-semibold tw:text-white tw:shadow-sm tw:transition tw:hover:bg-brand-700 tw:focus:outline-none tw:focus:ring-2 tw:focus:ring-brand-500 tw:focus:ring-offset-2 tw:dark:focus:ring-offset-gray-900"
+                            class="tw:flex tw:w-full tw:appearance-none tw:items-center tw:justify-center tw:rounded-lg tw:border-0 tw:bg-brand-600 tw:px-4 tw:py-2.5 tw:text-sm tw:font-semibold tw:text-white tw:shadow-sm tw:transition tw:hover:bg-brand-700 tw:focus:outline-none tw:focus:ring-2 tw:focus:ring-brand-500 tw:focus:ring-offset-2 tw:dark:focus:ring-offset-gray-900"
                         >
                             {{ $gettext('Sign In') }}
                         </button>
@@ -134,7 +134,7 @@
                             type="button"
                             role="button"
                             :title="$gettext('Sign In with Passkey')"
-                            class="tw:flex tw:w-full tw:items-center tw:justify-center tw:gap-2 tw:rounded-lg tw:border tw:border-gray-300 tw:bg-white tw:px-4 tw:py-2.5 tw:text-sm tw:font-medium tw:text-gray-700 tw:shadow-sm tw:transition tw:hover:bg-gray-50 tw:focus:outline-none tw:focus:ring-2 tw:focus:ring-brand-500/40 tw:dark:border-gray-700 tw:dark:bg-gray-800 tw:dark:text-gray-200 tw:dark:hover:bg-gray-700"
+                            class="tw:flex tw:w-full tw:appearance-none tw:items-center tw:justify-center tw:gap-2 tw:rounded-lg tw:border tw:border-gray-300 tw:bg-white tw:px-4 tw:py-2.5 tw:text-sm tw:font-medium tw:text-gray-700 tw:shadow-sm tw:transition tw:hover:bg-gray-50 tw:focus:outline-none tw:focus:ring-2 tw:focus:ring-brand-500/40 tw:dark:border-gray-700 tw:dark:bg-gray-800 tw:dark:text-gray-200 tw:dark:hover:bg-gray-700"
                             @click="logInWithPasskey"
                         >
                             {{ $gettext('Sign In with Passkey') }}
