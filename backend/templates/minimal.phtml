@@ -10,10 +10,13 @@
  * @var App\Http\ServerRequest $request
  * @var App\Environment $environment
  * @var App\View\GlobalSections $sections
+ * @var App\Service\Vite $vite
  */
 
 $title ??= null;
 $hide_footer ??= false;
+
+$tailwindDeps = $vite->getScriptAndDependencies('js/pages/AccountTailwind.js');
 ?>
 <!DOCTYPE html>
 <html lang="<?= $customization->getLocale()->getHtmlLang() ?>"
@@ -26,6 +29,11 @@ $hide_footer ??= false;
     <title><?= $this->e($customization->getPageTitle($title)) ?></title>
 
     <?= $this->fetch('partials/head') ?>
+
+    <script type="module" src="<?= $tailwindDeps->js ?>"></script>
+    <?php foreach ($tailwindDeps->css as $tailwindCssDep): ?>
+        <link rel="stylesheet" href="<?= $tailwindCssDep ?>">
+    <?php endforeach; ?>
 
     <?= $sections->get('head') ?>
 

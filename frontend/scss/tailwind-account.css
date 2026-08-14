@@ -1,0 +1,30 @@
+/*
+ * Tailwind CSS, scoped to the "minimal" layout (Login, Forgot Password,
+ * Two-Factor, Setup/Register). Prefixed with `tw:` and preflight is
+ * intentionally excluded so this can't collide with or reset the
+ * Bootstrap styling used everywhere else in the app.
+ */
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(tw);
+
+/* Explicit source scanning, since these templates live outside frontend/. */
+@source "../../backend/templates/frontend/account/*.phtml";
+@source "../components/Login.vue";
+
+/* Match the app's own dark mode toggle (html[data-bs-theme="dark"]) instead
+   of relying on prefers-color-scheme. */
+@custom-variant dark (&:where([data-bs-theme=dark], [data-bs-theme=dark] *));
+
+@theme prefix(tw) {
+    /* AzuraCast brand blue (matches $primary: #1e88e5 in _variables.scss). */
+    --color-brand-50: #e3f2fd;
+    --color-brand-100: #bbdefb;
+    --color-brand-200: #90caf9;
+    --color-brand-300: #64b5f6;
+    --color-brand-400: #42a5f5;
+    --color-brand-500: #2196f3;
+    --color-brand-600: #1e88e5;
+    --color-brand-700: #1976d2;
+    --color-brand-800: #1565c0;
+    --color-brand-900: #0d47a1;
+}
