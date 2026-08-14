@@ -3,7 +3,7 @@
   "license": "AGPL-3.0",
   "type": "module",
   "scripts": {
-    "build": "vite build --configLoader native",
+    "build": "node init && vite build --configLoader native",
     "serve": "vite --configLoader native",
     "tsc": "vue-tsc",
     "ci": "biome ci",
